@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLRYT — Essays &amp; Notes</title>
+    <style>
+        :root {
+            --bg-sepia: #F4EFE6;
+            --bg-sepia-dark: #EAE2D3;
+            --text-green: #1B3B2B;
+            --text-green-muted: #4A6356;
+            --accent-green: #2C5E43;
+            --border-color: #D5CCB8;
+            --font-serif: 'Georgia', 'Times New Roman', serif;
+            --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --max-width: 780px;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-sepia);
+            color: var(--text-green);
+            font-family: var(--font-serif);
+            font-size: 19px;
+            line-height: 1.75;
+            -webkit-font-smoothing: antialiased;
+            padding: 0 24px;
+        }
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            padding: 48px 0 32px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .site-title {
+            font-family: var(--font-sans);
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: var(--text-green);
+        }
+        nav ul { list-style: none; display: flex; gap: 28px; }
+        nav a {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            text-decoration: none;
+            color: var(--text-green-muted);
+            letter-spacing: 0.04em;
+            transition: color 0.2s ease;
+            padding-bottom: 4px;
+        }
+        nav a:hover, nav a.active {
+            color: var(--text-green);
+            border-bottom: 2px solid var(--text-green);
+        }
+        main { flex: 1; }
+        h1 { font-size: 2.25rem; line-height: 1.25; font-weight: normal; margin-bottom: 24px; letter-spacing: -0.01em; }
+        h2 { font-size: 1.5rem; line-height: 1.35; font-weight: normal; margin: 40px 0 16px; }
+        p { margin-bottom: 24px; }
+        a { color: var(--text-green); text-underline-offset: 4px; }
+        a:hover { color: var(--accent-green); }
+        .meta {
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            color: var(--text-green-muted);
+            letter-spacing: 0.03em;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .intro-lead { font-size: 1.25rem; color: var(--text-green-muted); margin-bottom: 36px; }
+        .featured-box {
+            background-color: var(--bg-sepia-dark);
+            padding: 32px;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 48px;
+        }
+        .featured-box h2 { margin-top: 0; }
+        .piece-list { list-style: none; }
+        .piece-item { padding: 24px 0; border-bottom: 1px solid var(--border-color); }
+        .piece-item:first-child { padding-top: 0; }
+        .piece-title { font-size: 1.35rem; text-decoration: none; display: block; margin-bottom: 8px; font-weight: normal; }
+        .piece-title:hover { text-decoration: underline; }
+        .piece-excerpt { font-size: 0.95rem; color: var(--text-green-muted); margin-bottom: 0; }
+        .btn {
+            display: inline-block;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            text-decoration: none;
+            background-color: var(--text-green);
+            color: var(--bg-sepia);
+            padding: 12px 24px;
+            border-radius: 3px;
+            border: 1px solid var(--text-green);
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .btn:hover { background-color: transparent; color: var(--text-green); }
+        footer {
+            margin-top: 80px;
+            padding: 32px 0 48px;
+            border-top: 1px solid var(--border-color);
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            color: var(--text-green-muted);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        @media (max-width: 600px) {
+            body { font-size: 17px; }
+            header { flex-direction: column; gap: 20px; }
+            nav ul { gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="site-title">SOLRYT</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="pieces.html">Pieces</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="intro">
+                <h1>Notes on quiet observation, literature, and deliberate living.</h1>
+                <p class="intro-lead">
+                    A digital notebook dedicated to slow reading, unhurried thought, and essays written without the noise of algorithms.
+                </p>
+            </section>
+
+            <section class="featured-box">
+                <span class="meta">Featured Piece &bull; November 2026</span>
+                <h2>The Architecture of Solitude</h2>
+                <p>
+                    Why modern life treats silence as an error to be corrected, and what happens when we deliberately carve out rooms—both physical and mental—where no one can reach us.
+                </p>
+                <a href="pieces.html#solitude" class="btn">Read Essay</a>
+            </section>
+
+            <section>
+                <span class="meta">Recent Writings</span>
+                <ul class="piece-list">
+                    <li class="piece-item">
+                        <a href="pieces.html#friction" class="piece-title">In Praise of Useful Friction</a>
+                        <p class="piece-excerpt">When everything becomes seamless, we lose the texture that makes an experience memorable.</p>
+                    </li>
+                    <li class="piece-item">
+                        <a href="pieces.html#rereading" class="piece-title">On Rereading Old Books</a>
+                        <p class="piece-excerpt">The ink on the page remains identical, yet the person holding the spine is never the same twice.</p>
+                    </li>
+                    <li class="piece-item">
+                        <a href="pieces.html#walking" class="piece-title">Thinking at Three Miles Per Hour</a>
+                        <p class="piece-excerpt">How long-distance walking untangles problems that sitting at a desk only tightens.</p>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <span>&copy; 2026 SOLRYT. Set in Georgia &amp; Sepia.</span>
+            <span>No trackers. No advertisements.</span>
+        </footer>
+    </div>
+</body>
+</html>

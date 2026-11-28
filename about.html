@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — SOLRYT</title>
+    <style>
+        :root {
+            --bg-sepia: #F4EFE6;
+            --bg-sepia-dark: #EAE2D3;
+            --text-green: #1B3B2B;
+            --text-green-muted: #4A6356;
+            --accent-green: #2C5E43;
+            --border-color: #D5CCB8;
+            --font-serif: 'Georgia', 'Times New Roman', serif;
+            --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --max-width: 780px;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-sepia);
+            color: var(--text-green);
+            font-family: var(--font-serif);
+            font-size: 19px;
+            line-height: 1.75;
+            -webkit-font-smoothing: antialiased;
+            padding: 0 24px;
+        }
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            padding: 48px 0 32px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .site-title {
+            font-family: var(--font-sans);
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: var(--text-green);
+        }
+        nav ul { list-style: none; display: flex; gap: 28px; }
+        nav a {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            text-decoration: none;
+            color: var(--text-green-muted);
+            letter-spacing: 0.04em;
+            transition: color 0.2s ease;
+            padding-bottom: 4px;
+        }
+        nav a:hover, nav a.active {
+            color: var(--text-green);
+            border-bottom: 2px solid var(--text-green);
+        }
+        main { flex: 1; }
+        h1 { font-size: 2.25rem; line-height: 1.25; font-weight: normal; margin-bottom: 24px; letter-spacing: -0.01em; }
+        h2 { font-size: 1.5rem; line-height: 1.35; font-weight: normal; margin: 40px 0 16px; }
+        p { margin-bottom: 24px; }
+        a { color: var(--text-green); text-underline-offset: 4px; }
+        a:hover { color: var(--accent-green); }
+        blockquote {
+            border-left: 3px solid var(--text-green);
+            padding-left: 20px;
+            margin: 32px 0;
+            font-style: italic;
+            color: var(--text-green-muted);
+        }
+        footer {
+            margin-top: 80px;
+            padding: 32px 0 48px;
+            border-top: 1px solid var(--border-color);
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            color: var(--text-green-muted);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        @media (max-width: 600px) {
+            body { font-size: 17px; }
+            header { flex-direction: column; gap: 20px; }
+            nav ul { gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="site-title">SOLRYT</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="pieces.html">Pieces</a></li>
+                    <li><a href="support.html">Support</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>About This Space</h1>
+
+            <p>
+                SOLRYT is an independent publication dedicated to long-form essays, philosophical reflections, and field notes gathered into a personal digital notebook—a permanent home for thoughts meant to outlast a social media feed.
+            </p>
+
+            <blockquote>
+                "A room without books is like a body without a soul, and a screen without rest is like a mind without sleep."
+            </blockquote>
+
+            <h2>Why Sepia and Forest Green?</h2>
+            <p>
+                Most modern websites are built like billboards: stark white backgrounds blasting harsh blue light, flanked by flashing banners and pop-ups competing for attention.
+            </p>
+            <p>
+                This site is designed like a physical book. The warm parchment background reduces glare and eye fatigue during evening reading, while deep forest green ink offers strong contrast without the harshness of pure black. There are no comment sections, no analytics scripts, and no infinite scrolls.
+            </p>
+
+            <h2>Correspondence</h2>
+            <p>
+                Thoughtful replies are always welcome. If a piece resonated with you or sparked a counter-argument, you can write directly to <a href="mailto:reader@example.com">reader@example.com</a>.
+            </p>
+        </main>
+
+        <footer>
+            <span>&copy; 2026 SOLRYT. Set in Georgia &amp; Sepia.</span>
+            <span>No trackers. No advertisements.</span>
+        </footer>
+    </div>
+</body>
+</html>
